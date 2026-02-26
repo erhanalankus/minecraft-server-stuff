@@ -1,3 +1,4 @@
+# try deleting all the quotes
 services:
   mc:
     image: itzg/minecraft-server:latest
@@ -5,10 +6,19 @@ services:
     ports:
       - 25565:25565
     environment:
+      MEMORY: 8G
       EULA: "TRUE"
+      MOTD: "Welcome to Çiğli"
+      DIFFICULTY: "normal"
+      ENABLE_WHITELIST: "true"
+      WHITELIST: "Babayaro3546,Canto"
+      DUMP_SERVER_PROPERTIES: "true"
+      ICON: /icon.png
+      OVERRIDE_ICON: true
     tty: true
     stdin_open: true
     restart: unless-stopped
     volumes:
       # attach a directory relative to the directory containing this compose file
       - ./data:/data
+      - ./icon.png:/icon.png
