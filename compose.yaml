@@ -7,12 +7,12 @@ services:
       - 25565:25565
     environment:
       MEMORY: 8G
-      EULA: "TRUE"
-      MOTD: "Welcome to Çiğli"
-      DIFFICULTY: "normal"
-      ENABLE_WHITELIST: "true"
-      WHITELIST: "Babayaro3546,Canto"
-      DUMP_SERVER_PROPERTIES: "true"
+      EULA: true
+      MOTD: Welcome to Çiğli
+      DIFFICULTY: normal
+      ENABLE_WHITELIST: true
+      WHITELIST: Babayaro3546,Canto
+      DUMP_SERVER_PROPERTIES: true
       ICON: /icon.png
       OVERRIDE_ICON: true
     tty: true
