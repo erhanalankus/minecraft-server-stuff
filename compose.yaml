@@ -1,4 +1,3 @@
-# try deleting all the quotes
 services:
   mc:
     image: itzg/minecraft-server:latest
@@ -19,6 +18,5 @@ services:
     stdin_open: true
     restart: unless-stopped
     volumes:
-      # attach a directory relative to the directory containing this compose file
       - ./data:/data
       - ./icon.png:/icon.png
